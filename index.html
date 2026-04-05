@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Meu Amor ❤️</title>
+
+    <style>
+        /* Importando uma fonte mais bonita */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+
+    body {
+    font-family:'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fce4ec 0%, #ffebee 100%);
+    color: #444;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+
+    header {
+    margin-bottom: 20px;
+    text-align: center;
+    animation: fadeIn 2s ease-in;
+    }
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    margin-top: 0;
+            color: #d81b60;
+            font-size: 4rem;
+            margin-bottom:0 auto 10px auto;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            display: inline-block;
+            width: 100%;
+        }
+
+        p { font-weight: 300; color: #880e4f; 
+        }
+
+/* Grid de Motivos */
+.reasons-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 45px;
+    width: 100%;
+    margin-bottom: 50px;
+    max-width: 1000px;
+    margin: 20px auto 50px auto;
+}
+
+.reason-card {
+    width: 260px;
+    height: 180px;
+    perspective: 1000px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+.reason-card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(216,27,96,0.15);
+    font-size: 1.1rem;
+}
+
+.card-front {
+    background: white;
+    color: #d81b60;
+    border: 2px solid #f8bbd0;
+    font-weight: 600;
+
+}
+
+.card-back {
+    background: linear-gradient(135deg, #d81b60, #ad1457);
+    color: white;
+    transform: rotateY(180deg);
+    line-height: 1.4;
+
+}
+
+/* Quiz Style */
+.quiz-container {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    margin-bottom: 50px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.quiz-container h2 {
+    color: #ad1457;
+    margin-top: 0;
+}
+
+.question {
+    margin-bottom: 30px;
+    padding: 15px;
+    border-bottom: 1px solid #fce4ec;
+}
+
+
+button {
+    padding: 12px 25px;
+    margin: 8px;
+    border: 2px solid #f8bbd0;
+    border-radius: 50px;
+    background-color: transparent;
+    color: #d81b60;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+button:hover {  
+    background-color: #f8bbd0;
+    transform: translateY(-2px);
+}
+
+/* Animações */
+    @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+    }
+
+/* Coraçõezinhos flutuantes (opcional/detalhe) */
+    .floating-heart {
+    position: fixed;
+    color: rgba(216, 27, 96, 0.2);
+    font-size: 20px;
+    z-index: -1;
+    animation: float 6s infinite linear;
+    }
+
+    @keyframes float {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+    }
+
+    .final-message {
+    font-family: 'Dancing Script', cursive; /* Aquela fonte que parece letra de mão */
+    font-size: 2.5rem;
+    color: #d81b60;
+    text-align: center;
+    margin: 40px auto 60px auto; /* Dá um espaço legal depois do quiz */
+    width: 100%;
+    animation: pulse 2s infinite; /* Faz a frase "pulsar" suavemente */
+}
+
+/* Efeito de pulsar para o "Eu te amo" */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="floating-heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+    <div class="floating-heart" style="left: 30%; animation-delay: 2s;">💖</div>
+    <div class="floating-heart" style="left: 70%; animation-delay: 1s;">💗</div>
+    <div class="floating-heart" style="left: 90%; animation-delay: 3s;">❤️</div>
+
+    <header>
+        <h1>Para meu Momo ❤️</h1>
+        <p>Passe o mouse nos cartões para descobrir meus segredos...</p>
+    </header>
+
+
+    <section class="reasons-grid">
+        <div class="reason-card">
+            <div class="card-inner">
+                <div class="card-front">Motivo #1</div>
+                <div class="card-back">Você é a pessoa mais incrível que eu já conheci, com um coração enorme e uma alma linda.</div>
+            </div>
+        </div>
+        <div class="reason-card">
+            <div class="card-inner">
+                <div class="card-front">Motivo #2</div>
+                <div class="card-back">Pela forma como você me trata e cuida de mim. ❤️</div>
+            </div>
+        </div>
+        <div class="reason-card">
+            <div class="card-inner">
+                <div class="card-front">Motivo #3</div>
+                <div class="card-back">Por todas as risadas que damos juntos.</div>
+            </div>
+        </div>
+            <div class="reason-card">
+                <div class="card-inner">
+                    <div class="card-front">Motivo #4</div>
+                    <div class="card-back">Por ser meu melhor amigo e o melhor abraço do mundo. 🤗</div>
+                </div>
+            </div>
+            <div class="reason-card">
+                <div class="card-inner">
+                    <div class="card-front">Motivo #5</div>
+                    <div class="card-back">Existem milhões de motivos, mas o mais importante é que eu te amo do jeito que você é, com todas as suas qualidades e até mesmo os seus defeitos. ❤️</div>
+    </section>
+
+    <section class="quiz-container">
+        <h2>Quiz: Quanto Você Me Conhece?</h2>
+        <div class="question">
+            <p>1.Qual é a minha comida favorita?</p>
+            <button onclick="checkAnswer(false,this)">Pizza</button>
+            <button onclick="checkAnswer(false,this)">Hambúrguer</button>
+            <button onclick="checkAnswer(true,this)">Áçai</button>
+        </div>
+
+        <div class="question">
+            <p>2.Qual é o meu filme favorito?</p>
+            <button onclick="checkAnswer(true,this)">Não tenho preferido</button>
+            <button onclick="checkAnswer(false,this)">Kung Fu Panda</button>
+            <button onclick="checkAnswer(false,this)">Rambo</button>
+        </div>
+
+        <div class="question">
+            <p>3.Qual é a minha cor favorita?</p>
+            <button onclick="checkAnswer(true,this)">Azul</button>
+            <button onclick="checkAnswer(false,this)">Vermelho</button>
+            <button onclick="checkAnswer(false,this)">Verde</button>
+        </div>
+
+        <div class="question">
+            <p>4.Qual é o meu maior sonho?</p>
+            <button onclick="checkAnswer(true,this)">Ter uma família com você</button>
+            <button onclick="checkAnswer(false,this)">Viajar pelo mundo</button>
+            <button onclick="checkAnswer(false,this)">Comprar uma casa grande</button>
+        </div>
+
+        <div class="question">
+            <p>5.Qual é a minha música favorita?</p>
+            <button onclick="checkAnswer(false,this)">Shape of You - Ed Sheeran</button>
+            <button onclick="checkAnswer(false,this)">All of Me - John Legend</button>
+            <button onclick="checkAnswer(true,this)">Iris - Goo Goo Dolls</button>
+        </div>
+
+        <div class="question">
+            <p>6.Qual é o meu hobby favorito?</p>
+            <button onclick="checkAnswer(false,this)">Cozinhar</button>
+            <button onclick="checkAnswer(true,this)">Assistir séries e filmes</button>
+            <button onclick="checkAnswer(false,this)">Tocar instrumentos</button>
+        </div>
+    </section>
+
+    <div class="final-message">
+        <h2>Obrigado por ser quem você é, meu amor! ❤️</h2>
+        <p>Espero que tenha gostado dessa pequena surpresa. Te amo muito! 😘❤️</p>
+        <p>Com todo meu amor, <br> Sua princesinha ❤️</p>
+    </div>
+    <script>
+          function checkAnswer(isCorrect, button) {
+            if (isCorrect) {
+                button.style.backgroundColor = "#4CAF50";
+                button.style.color = "white";
+                button.style.borderColor = "#4CAF50";
+                button.innerText = "Acertou! ❤️";
+            } else {
+                button.style.backgroundColor = "#f44336";
+                button.style.color = "white";
+                button.style.borderColor = "#f44336";
+                button.innerText = "Quase... rs";
+            }
+        }
+    </script>
+    </body>
+</html>
